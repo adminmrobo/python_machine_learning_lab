@@ -2,7 +2,16 @@
 
 12~14층이 문을 열어 그림 23장이 필요합니다. 지금 사이트의 12~14층 표지는 “공사 중” 그림이고, 일러스트·단계 장면은 아직 없습니다(파일이 없으면 그 자리는 비워 두고 페이지는 정상으로 보입니다).
 
-## 한 번에 하는 법
+## 꾸러미 방식 (권장)
+
+회원님 컴퓨터에서 돌리고 결과만 돌려받는 방식입니다.
+
+1. 꾸러미 만들기: `python3 docs/image_prompts_w12_14/make_package.py` → `pyml_w12_14_GPT_23.zip` (jobs.jsonl · gpt_images.py · refs/ · 00_안내.txt)
+2. 회원님 컴퓨터에서 zip을 풀고 `python gpt_images.py . --dry-run` → `--limit 5` → `--budget 15` (안내 파일 참고)
+3. 돌려받은 out 폴더(zip)를 사이트에 넣기: `python3 docs/image_prompts_w12_14/gen_images.py --install --from out.zip`
+4. `python3 build/build.py` 뒤 언어팩 조립(중국어판)과 7개 언어 선택 메뉴 복원
+
+## 이 저장소에서 바로 하는 법
 
 ```bash
 pip install openai pillow

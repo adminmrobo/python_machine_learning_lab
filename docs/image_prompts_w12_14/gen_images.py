@@ -8,6 +8,7 @@
 #   python3 docs/image_prompts_w12_14/gen_images.py --kind cover         # 표지 4장
 #   python3 docs/image_prompts_w12_14/gen_images.py                      # 23장 모두
 #   python3 docs/image_prompts_w12_14/gen_images.py --install            # out/의 PNG를 사이트 자리(assets/img)에 WebP로 넣기
+#   python3 docs/image_prompts_w12_14/gen_images.py --install --from out.zip   # 꾸러미(make_package.py)로 만들어 돌려받은 out 폴더·zip 넣기
 #   python3 build/build.py                                               # 사이트 다시 만들기
 #
 # 원본 PNG는 docs/image_prompts_w12_14/out/ 에 저장되고, 이미 있으면 건너뜁니다(--force로 다시 만듦).
@@ -77,10 +78,11 @@ def generate(client, p, model, quality, use_refs):
     raise last
 
 
-def install(p):
+def install(p, src_dir=None):
     from PIL import Image
-    src = os.path.join(OUT, p['id'] + '.png')
-    if not os.path.exists(src): return False
+    d0 = src_dir or OUT
+    src = next((os.path.join(d0, p['id'] + e) for e in ('.png', '.webp') if os.path.exists(os.path.join(d0, p['id'] + e))), None)
+    if not src: return False
     im = Image.open(src).convert('RGB'); tw, th = TARGET[p['kind']]
     r = tw / th; w, h = im.size
     if w / h > r: nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
@@ -107,12 +109,19 @@ def main():
     ap.add_argument('--no-refs', action='store_true', help='캐릭터 참고 그림을 보내지 않음 (generations 엔드포인트)')
     ap.add_argument('--force', action='store_true', help='out/에 이미 있어도 다시 만들기')
     ap.add_argument('--dry-run', action='store_true', help='API를 부르지 않고 보낼 내용만 출력')
-    ap.add_argument('--install', action='store_true', help='out/의 PNG를 assets/img에 WebP로 넣기 (API 안 부름)')
+    ap.add_argument('--install', action='store_true', help='out/의 PNG·WebP를 assets/img에 WebP로 넣기 (API 안 부름)')
+    ap.add_argument('--from', dest='src', help='--install과 함께: 돌려받은 out 폴더나 out zip 경로 (꾸러미 방식)')
     a = ap.parse_args()
     P = json.load(open(os.path.join(HERE, 'prompts.json'), encoding='utf-8'))
     P = [p for p in P if (not a.only or p['id'] in a.only) and (not a.kind or p['kind'] == a.kind)]
     if a.install:
-        for p in P: print(('설치  ' if install(p) else '없음  ') + p['id'])
+        src = a.src
+        if src and src.lower().endswith('.zip'):
+            import zipfile, tempfile
+            tmp = tempfile.mkdtemp(); zipfile.ZipFile(src).extractall(tmp)
+            hit = [r for r, _, fs in os.walk(tmp) if any(f.startswith(('cover_', 'ill_', 'scene_')) for f in fs)]
+            src = hit[0] if hit else tmp
+        for p in P: print(('설치  ' if install(p, src) else '없음  ') + p['id'])
         print('다음: python3 build/build.py'); return
     os.makedirs(OUT, exist_ok=True)
     if a.dry_run:

@@ -6,12 +6,12 @@ Bright white-and-pale-sky-blue background, clean daylight research-building mood
 ABSOLUTELY NO text, letters, numbers, question marks, logos or signs anywhere in the image.
 Characters must match the attached reference sprites exactly (faces, hair, outfits, colors). Do not add a white robot.
 Cast (use only those named in each prompt):
-- Doctor: man with thin teal square glasses, swept-back black-and-white hair tied in a short ponytail, white lab coat.
-- Assistant Haru: girl with long pink hair in two buns with a navy streak, white lab coat, jeans.
-- Fruit-fly researcher: small humanoid fruit fly with big red compound eyes, white lab coat over black vest, black gloves.
-- Abacus Bot: boxy beige robot with a green screen face showing sparkly eyes, holding a wooden abacus.
-- Intern Sia: girl with long straight black hair and side-swept bangs, dark dress with white collar.
-- Intern Moa: girl with long light-brown hair, white ribbon and checkered ribbon above the ears, cream outfit with red bow.
-- X1 / X2 / X3: mysterious dark silhouettes; X1 has a pink ribbon, X2 a teal glasses glint, X3 a small yellow bell.
+- Doctor: man in his thirties, dark charcoal spiky hair with a white streak at the front, thick black eyebrows, teal rectangular glasses, white lab coat over a black vest, white shirt and black tie.
+- Assistant Haru: woman in her twenties, long pink hair with navy streaks (one thick navy streak down the center of the bangs), two round hair buns, big blue eyes, lavender hoodie under an open white lab coat.
+- Fruit-fly researcher: tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings.
+- Abacus Bot: boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads, holding a wooden abacus.
+- Intern Sia: woman in her twenties, long straight jet-black hair, no hair accessories, gray eyes, charcoal-black long maid dress with a large gray bow at the collar and a white frilled apron.
+- Intern Moa: woman in her twenties, long ash-beige wavy hair, white frilled headband and one white ribbon, amber eyes, camel knit cardigan, red and navy plaid bow tie, white frilled apron, navy skirt.
+- X1 / X2 / X3: mysterious all-black silhouettes with small pink cheeks; X1 has a ponytail and a big pink bow, X2 a beret and round teal glasses, X3 a cat-eared hood with two yellow drawstring bells.
 Height order: Doctor >= Haru > Abacus Bot > Fruit fly (fruit fly is the smallest).
 Team colors: Fruit-fly team = red accents (Sia, X1, X2); Abacus-Bot team = teal accents (Moa, Haru, X3).
