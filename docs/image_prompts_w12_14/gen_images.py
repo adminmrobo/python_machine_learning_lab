@@ -89,14 +89,14 @@ def install(p, src_dir=None):
     else: nh = int(w / r); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     if p['kind'] == 'cover':
         d = os.path.join(ROOT, 'assets', 'img')
-        im.resize((tw, th), Image.LANCZOS).save(os.path.join(d, p['id'] + '.webp'), 'WEBP', lossless=True)
-        im.resize((2048, 1152), Image.LANCZOS).save(os.path.join(d, p['id'] + '@2x.webp'), 'WEBP', lossless=True)
+        im.resize((tw, th), Image.LANCZOS).save(os.path.join(d, p['id'] + '.webp'), 'WEBP', quality=88, method=6)
+        im.resize((2048, 1152), Image.LANCZOS).save(os.path.join(d, p['id'] + '@2x.webp'), 'WEBP', quality=88, method=6)
         og = im.resize((960, 540), Image.LANCZOS).quantize(colors=128, method=Image.MEDIANCUT)
         og.save(os.path.join(d, 'og', p['id'] + '.png'), optimize=True)
     else:
         d = os.path.join(ROOT, 'assets', 'img', p['kind'])
         os.makedirs(d, exist_ok=True)
-        im.resize((tw, th), Image.LANCZOS).save(os.path.join(d, p['id'] + '.webp'), 'WEBP', lossless=True)
+        im.resize((tw, th), Image.LANCZOS).save(os.path.join(d, p['id'] + '.webp'), 'WEBP', quality=88, method=6)
     return True
 
 
