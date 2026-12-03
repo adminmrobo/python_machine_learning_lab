@@ -49,7 +49,10 @@
 | 9F | 9 | [회귀 모델 읽기 — 오차 · 결정계수 · SHAP](weeks/w09_reading_regression_models.html) | 주판봇팀 승 |
 | 10F | 10 | [실제 사례 — 드문 청구 잡기와 의료비 예측](weeks/w10_real_cases_insurance.html) | 초파리팀 승 |
 | 11F | 11 | [물고기 한 마리에서 — 나무 · 숲 · 내리막 걸음](weeks/w11_fish_trees_forest_gradient.html) | 주판봇팀 승 |
-| 12F~15F | 12~15 | 공사 중 (강의 자료를 받으면 엽니다) | — |
+| 12F | 12 | [정답 없이 무리 찾기 — 비지도 학습](weeks/w12_unsupervised_kmeans_pca.html) | 초파리팀 승 |
+| 13F | 13 | [해 보고 받은 점수로 배우기 — 강화학습](weeks/w13_reinforcement_learning.html) | 초파리팀 승 |
+| 14F | 14 | [증거로 믿음을 고친다 — 베이지안과 언어 모델](weeks/w14_bayesian_and_language_models.html) | 초파리팀 승 |
+| 15F | 15 | 공사 중 (강의 자료를 받으면 엽니다) | — |
 | B1 | — | [**지하 실전 연습장**](practice/index.html) — 생선가게 · 택시회사 · 배터리 공장 · 보험사 | 미션 판정 |
 
 ## 구성
@@ -58,6 +61,7 @@
 index.html                 건물 안내도 (강좌 안내 · 15층 · 두 팀 · 공부하는 법 · 실습 도구)
 weeks/wNN_*.html           층 페이지 (단일 파일)
 practice/index.html        지하 실전 연습장 (네 장면, 미션 자동 판정)
+slides/                    통합 실습 슬라이드 · 정답 노트북 (10~11층 · 12~14층, 한국어 · 中文)
 data/rides.csv             택시 1,200건 (수업용 합성 데이터)
 data/payments.csv          결제 800건 (수업용 합성 데이터)
 data/fishmarket_practice.csv  물고기 159마리 (JSE fishcatch — 1917년 핀란드 랭겔매베시 호수 어획 기록, 11층)
@@ -129,7 +133,10 @@ docs/                      검토 보고서 · 그림 지시문
 | 9F | 9 | [读懂回归模型 —— 误差 · 决定系数 · SHAP](weeks/w09_reading_regression_models.zh.html) | 算盘宝队胜 |
 | 10F | 10 | [真实案例 —— 捕捉罕见理赔与预测医疗费](weeks/w10_real_cases_insurance.zh.html) | 果蝇队胜 |
 | 11F | 11 | [从一条鱼开始 —— 树 · 森林 · 下坡的脚步](weeks/w11_fish_trees_forest_gradient.zh.html) | 算盘宝队胜 |
-| 12F~15F | 12~15 | 施工中（收到讲义后开放） | — |
+| 12F | 12 | [没有答案也能找群组 —— 无监督学习](weeks/w12_unsupervised_kmeans_pca.zh.html) | 果蝇队胜 |
+| 13F | 13 | [靠尝试后得到的分数学习 —— 强化学习](weeks/w13_reinforcement_learning.zh.html) | 果蝇队胜 |
+| 14F | 14 | [用证据修正信念 —— 贝叶斯与语言模型](weeks/w14_bayesian_and_language_models.zh.html) | 果蝇队胜 |
+| 15F | 15 | 施工中（收到讲义后开放） | — |
 | B1 | — | [**地下实战练习场**](practice/index.zh.html) —— 鱼店 · 出租车公司 · 电池工厂 · 保险公司 | 任务判定 |
 
 ## 构成
@@ -138,6 +145,7 @@ docs/                      검토 보고서 · 그림 지시문
 index.html                 건물 안내도 (강좌 안내 · 15층 · 두 팀 · 공부하는 법 · 실습 도구)
 weeks/wNN_*.html           층 페이지 (단일 파일)
 practice/index.html        지하 실전 연습장 (네 장면, 미션 자동 판정)
+slides/                    통합 실습 슬라이드 · 정답 노트북 (10~11층 · 12~14층, 한국어 · 中文)
 data/rides.csv             택시 1,200건 (수업용 합성 데이터)
 data/payments.csv          결제 800건 (수업용 합성 데이터)
 data/fishmarket_practice.csv  鱼159条（JSE fishcatch — 1917年芬兰朗厄尔迈韦西湖渔获记录，11层）

@@ -530,3 +530,161 @@ plt.xlabel("importance")
 plt.title("Width (thickness) decides most of the forest's answer")
 plt.show()''',
 '제한 없는 나무는 학습 R² 1.000 — 본 물고기는 모두 맞혔지만 시험에서는 0.923입니다. 숲은 시험 0.951, 평균 오차 51g으로 가장 좋습니다. 중요도 1위가 길이가 아니라 두께(Width)라는 점은 교안의 “길이 ≥ 40cm?” 예시와 다릅니다 — 실제 데이터에게 물어봐야 아는 부분입니다.')
+
+# ───────── 12층 ───────── (「12~14층 통합 실습」 PART 1 실습 1-1 · 1-3)
+C('12', 1, 'sia', '품종을 가리고 K-Means로 세 무리 — 무리의 정체를 교차표로',
+'[역할] 너는 데이터 분석 조교야.\n[데이터] fishmarket_practice.csv — 열은 Species, Weight(g), Length1~3(cm), Height(cm), Width(cm)\n[요청] Weight가 0인 행을 빼고 숫자 열 6개를 표준화한 뒤 K-Means(k=3)로 무리를 나눠 줘. 무리별 마리 수와 평균 무게, Species × 무리 교차표를 출력해 줘.\n[조건] Colab에서 바로 실행되는 코드 한 덩어리, def 없이, 주석은 한국어, random_state=42', '''
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import KMeans
+
+url = "https://raw.githubusercontent.com/adminmrobo/python_machine_learning_lab/main/data/fishmarket_practice.csv"
+df = pd.read_csv(url)
+df = df[df["Weight"] > 0]          # 무게 0g 기록 빼기
+X = df[["Weight", "Length1", "Length2", "Length3", "Height", "Width"]]
+X_std = StandardScaler().fit_transform(X)   # 단위 맞추기(표준화)
+
+km = KMeans(n_clusters=3, n_init=10, random_state=42)
+df["cluster"] = km.fit_predict(X_std)
+print(df.groupby("cluster")["Weight"].agg(["count", "mean"]).round(0))
+print(pd.crosstab(df["Species"], df["cluster"]))''',
+'세 무리는 30 · 66 · 62마리, 평균 무게로 보면 작은 · 중간 · 큰 물고기입니다. 빙어 14마리가 한 무리에 모인 것은 빙어여서가 아니라 가장 작아서입니다 — 넣은 숫자 여섯 개가 모두 크기를 재기 때문이에요. 무리 번호(0 · 1 · 2)는 실행 환경에 따라 순서가 바뀔 수 있으니 마리 수와 평균으로 확인하세요.')
+
+C('12', 2, 'moa', '숫자 여섯 개를 PCA 두 축으로 — 담은 정보와 그림',
+'방금 표준화한 물고기 숫자 6개를 PCA로 2개 축으로 줄여 주세요.\n축마다 담은 정보(설명된 분산 비율)와 합계를 출력하고,\nPC1 · PC2 산점도를 품종별 색으로 그려 주세요(그래프 글자는 영어).', '''
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
+
+url = "https://raw.githubusercontent.com/adminmrobo/python_machine_learning_lab/main/data/fishmarket_practice.csv"
+df = pd.read_csv(url)
+df = df[df["Weight"] > 0]
+X_std = StandardScaler().fit_transform(df[["Weight", "Length1", "Length2", "Length3", "Height", "Width"]])
+
+pca = PCA(n_components=2)
+Z = pca.fit_transform(X_std)
+print("explained ratio:", pca.explained_variance_ratio_.round(3), " total:", pca.explained_variance_ratio_.sum().round(3))
+print("PC1 weights:", pca.components_[0].round(2))
+
+for sp in df["Species"].unique():
+    m = (df["Species"] == sp).values
+    plt.scatter(Z[m, 0], Z[m, 1], s=18, label=sp)
+plt.xlabel("PC1 (overall size)")
+plt.ylabel("PC2 (body shape)")
+plt.legend(fontsize=8)
+plt.title("Two axes keep 96% of the information")
+plt.show()''',
+'두 축이 87.8% + 8.5% = 96.3%를 담습니다. PC1의 계수가 모두 0.34 ~ 0.43으로 비슷한 것은 “여섯 숫자가 함께 커지는 방향 = 크기”라는 뜻이고, 품종 색은 PC2(몸이 높은가)를 따라 위아래로 갈립니다. 축의 이름은 AI가 아니라 계수를 보고 사람이 붙입니다.')
+
+# ───────── 13층 ───────── (PART 2 실습 2-1 · 2-2)
+C('13', 1, 'asst', '매대 세 곳 — ε-greedy로 1,000명에게 팔아 보기',
+'[역할] 너는 강화학습 조교야.\n[데이터] 파일 없음 — 매대 3곳, 손님이 살 확률 0.3, 0.5, 0.7로 시뮬레이션.\n[요청] ε-greedy(ε=0.1)로 1,000번 매대를 고르는 코드를 numpy로 짜 줘. 매대별 추정 확률, 고른 횟수, 총 판매를 출력하고 고른 횟수를 막대로 그려 줘.\n[조건] Colab에서 바로 실행, def 없이, 주석은 한국어, 그래프 글자는 영어, rng = np.random.default_rng(0)', '''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(0)
+p = [0.3, 0.5, 0.7]        # 매대 A·B·C에서 손님이 살 확률 (AI는 모른다)
+eps = 0.1                  # 탐험 비율: 10%는 아무 매대나 시도
+counts = np.zeros(3)       # 매대별로 고른 횟수
+values = np.zeros(3)       # 매대별 평균 보상(추정)
+total = 0
+
+for t in range(1000):
+    a = rng.integers(3) if rng.random() < eps else int(np.argmax(values))
+    r = float(rng.random() < p[a])                 # 팔리면 1, 아니면 0
+    counts[a] += 1
+    values[a] += (r - values[a]) / counts[a]       # 평균을 조금씩 고치기
+    total += r
+
+print("추정 확률:", values.round(2))
+print("고른 횟수:", counts)
+print("총 판매:", total)
+plt.bar(["A", "B", "C"], counts, color=["#c9d1d9", "#c9d1d9", "#1e55c8"])
+plt.ylabel("times chosen")
+plt.title("The AI ends up choosing stall C most of the time")
+plt.show()''',
+'C 매대를 926번 골랐고 추정 확률 0.70은 진짜 값과 같습니다. A · B는 적게 골라 추정이 덜 정확합니다(0.31 · 0.41) — 탐험을 10%만 했기 때문입니다. eps를 0으로 바꿔 다시 돌려 보세요. 처음 팔린 매대에 갇히는 것이 보입니다.')
+
+C('13', 2, 'sia', '4×4 창고의 배달 로봇 — Q러닝 300판',
+'[역할] 너는 강화학습 조교야.\n[데이터] 파일 없음 — 4×4 바닥(위치 0~15). 0에서 출발, 15는 창고(+1), 5는 물웅덩이(−1), 한 걸음마다 −0.01. 행동은 위·아래·왼쪽·오른쪽, 벽에 부딪히면 제자리.\n[요청] Q러닝으로 300판 학습(alpha 0.5, gamma 0.9, ε 0.2, 한 판 최대 50걸음)하고, 위치별 최고 행동을 4×4 화살표로 출력하고 판마다 걸음 수 그래프를 그려 줘.\n[조건] Colab에서 바로 실행, def 없이, 주석은 한국어, 그래프 글자는 영어, rng = np.random.default_rng(0)', '''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(0)
+goal, hole = 15, 5                     # 15번 위치 = 창고(+1), 5번 위치 = 물웅덩이(−1)
+dr, dc = [-1, 1, 0, 0], [0, 0, -1, 1]  # 행동 0~3: 위, 아래, 왼쪽, 오른쪽
+Q = np.zeros((16, 4))                  # Q표: 위치 16곳 × 행동 4가지
+alpha, gamma, eps = 0.5, 0.9, 0.2
+steps_log = []
+
+for ep in range(300):                  # 300판 연습
+    s = 0
+    for step in range(50):
+        a = rng.integers(4) if rng.random() < eps else int(np.argmax(Q[s]))
+        s2 = min(max(s // 4 + dr[a], 0), 3) * 4 + min(max(s % 4 + dc[a], 0), 3)
+        reward = 1.0 if s2 == goal else (-1.0 if s2 == hole else -0.01)
+        done = s2 == goal or s2 == hole
+        Q[s, a] += alpha * (reward + gamma * Q[s2].max() * (not done) - Q[s, a])
+        s = s2
+        if done: break
+    steps_log.append(step + 1)
+
+arrows = np.array(list("^v<>"))[Q.argmax(axis=1)]   # ^ 위  v 아래  < 왼쪽  > 오른쪽
+arrows[goal], arrows[hole] = "G", "H"
+print(arrows.reshape(4, 4))
+print("처음 20판 평균 걸음:", np.mean(steps_log[:20]), "/ 마지막 20판:", np.mean(steps_log[-20:]))
+plt.plot(steps_log)
+plt.xlabel("episode"); plt.ylabel("steps to finish")
+plt.title("The robot finds a shorter path as it learns")
+plt.show()''',
+'화살표를 0번부터 따라가면 > > v v > v, 6걸음으로 웅덩이(H)를 피해 창고(G)에 닿습니다. 마지막 20판 평균이 6이 아니라 6.7인 것은 학습 중에도 20%는 아무 방향으로 가 보기(탐험) 때문입니다. reward의 −0.01을 0으로 바꿔 보면 로봇이 출발점에서 움직이지 않습니다 — 점수표가 행동을 정합니다.')
+
+# ───────── 14층 ───────── (PART 3 실습 3-1 · 3-2, 언어 예시는 영어)
+C('14', 1, 'moa', '신메뉴 손님 20명 — 베타 분포로 믿음 고치기',
+'[역할] 너는 통계 조교야.\n[데이터] 파일 없음 — 신메뉴(고등어 버거) 손님 20명 중 15명 만족.\n[요청] 사전 Beta(2,2)에서 베이즈 갱신한 사후 분포를 구해 줘. 사전·사후 평균과 사후 95% 구간을 출력하고, 두 분포를 한 그래프에 그려 줘.\n[조건] scipy 사용, def 없이, 주석은 한국어, 그래프 글자는 영어', '''
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import beta
+
+x = np.linspace(0, 1, 200)
+a0, b0 = 2, 2                      # 사전 믿음: "반반쯤일 것"
+like, dislike = 15, 5              # 손님 20명: 만족 15, 불만 5
+a1, b1 = a0 + like, b0 + dislike   # 사후 = 사전 + 증거
+
+print("사전 평균:", round(a0 / (a0 + b0), 3))
+print("사후 평균:", round(a1 / (a1 + b1), 3))
+print("95% 구간:", beta.ppf([0.025, 0.975], a1, b1).round(3))
+
+plt.plot(x, beta.pdf(x, a0, b0), "--", color="gray", label="before (prior)")
+plt.plot(x, beta.pdf(x, a1, b1), color="teal", label="after 20 customers (posterior)")
+plt.xlabel("share of satisfied customers")
+plt.legend()
+plt.title("Evidence moves and sharpens the belief")
+plt.show()''',
+'평균이 0.5에서 0.708로 움직였고, 95% 구간은 0.516 ~ 0.868입니다. 15 ÷ 20 = 0.75와 다른 것은 처음 믿음(반반쯤)을 함께 넣었기 때문이에요. like, dislike를 150, 50으로 바꾸면 구간이 0.68 ~ 0.80으로 좁아집니다 — 같은 비율이라도 증거가 많으면 확신이 커집니다.')
+
+C('14', 2, 'sia', '영어 리뷰 24문장 — 단어를 세어 긍정 · 부정 맞히기',
+'[역할] 너는 자연어 처리 조교야.\n[데이터] 어시장 영어 리뷰 24문장(긍정 12, 부정 12)을 직접 써서 리스트로 만들어 줘.\n[요청] CountVectorizer로 단어를 세고 MultinomialNB로 학습한 뒤, 새 문장 5개 \'fresh fish and friendly staff\', \'expensive and smelled bad\', \'small portions but tasty\', \'the fish was not fresh\', \'not bad, quite fresh\'의 긍정·부정 확률을 표로 보여 줘.\n[조건] Colab에서 바로 실행, def 없이, 주석은 한국어', '''
+import pandas as pd
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+
+reviews = [
+ "the fish was fresh and tasty", "very fresh sashimi, will come back", "friendly owner and big portions", "fair price and great taste",
+ "the mackerel was rich and fresh", "neat packing and fast delivery", "my kids loved the fish", "the squid was fresh and amazing",
+ "kind staff helped me choose", "i will buy here again", "the flounder was firm and fresh", "thank you for the free extra fish",
+ "the fish smelled bad and tasted awful", "the sashimi was mushy, so disappointed", "too expensive and tiny portions", "rude staff, bad experience",
+ "strong smell, not fresh at all", "terrible packing, everything leaked", "not worth the price, bland taste", "the squid was tough and too salty",
+ "late delivery and the ice melted", "i will never buy here again", "the mackerel was dry and smelled fishy", "not as described, disappointed"]
+labels = ["positive"] * 12 + ["negative"] * 12
+
+vec = CountVectorizer()                      # 단어마다 몇 번 나왔는지 센다
+X_text = vec.fit_transform(reviews)
+nb = MultinomialNB().fit(X_text, labels)
+
+new = ["fresh fish and friendly staff", "expensive and smelled bad", "small portions but tasty",
+       "the fish was not fresh", "not bad, quite fresh"]
+prob = nb.predict_proba(vec.transform(new))
+print(pd.DataFrame(prob.round(2), index=new, columns=nb.classes_))''',
+'앞의 두 문장은 확신 있게 맞히고(0.94 · 0.93), 칭찬과 불평이 섞인 셋째는 0.67로 확신이 낮습니다. 그런데 넷째 “the fish was not fresh”는 긍정 0.66, 다섯째 “not bad, quite fresh”는 부정 0.80 — 둘 다 틀렸습니다. 단어를 세기만 해서 not이 무엇을 꾸미는지 모르기 때문이에요. 생성형 AI가 쓴 리뷰로 돌리면 소수점은 달라집니다.')

@@ -1,0 +1,257 @@
+[
+ {
+  "id": "cover_index",
+  "kind": "cover",
+  "alt": "1~14층에 불이 켜지고 꼭대기 15층에만 공사 비계와 크레인이 걸린 연구소 건물 앞 잔디밭에, 초파리팀·박사·주판봇팀 아홉 식구가 나란히 선 픽셀 그림",
+  "prompt": "A tall white 15-story research building seen from the front lawn on a bright day. Floors 1 to 14 have warm lit windows; only the top 15th floor still has scaffolding and a small yellow crane.\nThrough the 12th-14th floor windows tiny scenes are visible: fish gathering into three circles (12th), a robot walking on a 4x4 floor grid toward a crate (13th), a balance scale with cards (14th).\nOn the lawn, the nine members stand in one row, full body, nobody cropped: Fruit-fly researcher, Intern Sia, X1, X2 (Fruit-fly team, red accents) on the left; the Doctor in the middle; Intern Moa, Assistant Haru, X3, Abacus Bot (Abacus-Bot team, teal accents) on the right. Everyone looks up at the building, cheerful.",
+  "refs": [
+   "doc",
+   "asst",
+   "fly",
+   "robo",
+   "sia",
+   "moa",
+   "x1",
+   "x2",
+   "x3"
+  ]
+ },
+ {
+  "id": "cover_12",
+  "kind": "cover",
+  "alt": "12층 무리 찾기 연구실. 이름표를 뗀 물고기들이 바닥의 세 원 안으로 모이고, 원 가운데 깃발(중심)이 조금씩 옮겨지며, 벽 화면에는 비스듬한 막대 모양으로 늘어선 점들이 보이는 픽셀 그림",
+  "prompt": "Interior of the 12th floor: a bright lab with white walls and a pale blue floor. On the floor, three large colored circles (green, blue, amber) painted like target zones; about thirty small fish tokens without name tags slide toward the nearest circle. In the center of each circle stands a small flag on a stand (the cluster center), with faint footprints showing it was moved a little.\nBack wall: a big monitor with a 3D scatter of dots forming a long slanted bar inside a wireframe cube, and one thick arrow along the bar (principal axis). No labels.\nCharacters, full body: Intern Sia rotates the 3D view with a hand gesture; Assistant Haru, surprised, holds an empty name-tag box; the Doctor points at the three circles with a pointer; Abacus Bot tries to push all fish into one circle by weight with a scale; Fruit-fly researcher, with a clipboard, holds a ruler and a caliper (shape matters).",
+  "refs": [
+   "sia",
+   "asst",
+   "doc",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "cover_13",
+  "kind": "cover",
+  "alt": "13층 시장 바닥에 그려진 4×4 격자 위를 배달 로봇이 화살표를 따라 창고로 가고, 옆에는 매대 세 곳에 손님이 줄 서 있으며, 연구소 식구들이 점수판을 들고 지켜보는 픽셀 그림",
+  "prompt": "The 13th floor turned into an indoor market training ground. Left half: a 4x4 grid of floor tiles; one tile is a small blue puddle, the far corner tile is a green delivery crate zone. A small cargo cart robot (NOT white, painted orange-and-gray, clearly different from Abacus Bot) follows painted arrows on the tiles toward the crate, avoiding the puddle.\nRight half: three market stalls in a row with different numbers of customers queuing (few, medium, many), each stall with a blank wooden board.\nCharacters, full body: Abacus Bot excitedly holds up a blank scoreboard; Assistant Haru looks surprised; the Doctor gives a thumbs-up near the crate; Intern Moa writes on a clipboard by the stalls; Fruit-fly researcher peers at the puddle tile with a magnifying glass.",
+  "refs": [
+   "robo",
+   "asst",
+   "doc",
+   "moa",
+   "fly"
+  ]
+ },
+ {
+  "id": "cover_14",
+  "kind": "cover",
+  "alt": "14층 저울 연구실. 한쪽 접시에는 “처음 믿음” 구슬, 다른 접시에는 손님들이 건넨 증거 카드가 쌓이고, 벽에는 영어 단어 블록이 사슬처럼 이어지는 화면이 있으며 연구소 식구들이 지켜보는 픽셀 그림",
+  "prompt": "The 14th floor: a calm lab with a large brass balance scale in the center. On the left pan sits a glass jar of marbles (the prior belief); on the right pan, a growing stack of small blank cards handed over by a short queue of customers holding burgers.\nA wall monitor shows a smooth bell-shaped curve getting sharper (no axes text), and next to it a row of blank wooden word blocks connected by little arrows like a chain (language model), blocks are blank.\nA bench in front holds a smoke detector-like fish sniffer device with a small red light.\nCharacters, full body: Intern Moa thinks with a finger on her chin; the Doctor adjusts the balance; Assistant Haru looks shocked at the sniffer device; Abacus Bot calculates on its abacus; Fruit-fly researcher holds a clipboard next to the word-block chain.",
+  "refs": [
+   "moa",
+   "doc",
+   "asst",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "ill_12_1",
+  "kind": "ill",
+  "alt": "저울 하나에는 무게만 큰 소리로 외치고, 다른 쪽은 같은 잣대로 줄을 맞추는 두 측정대",
+  "prompt": "Two measuring tables side by side. Left table: a huge scale whose dial is enormous while a tiny ruler and caliper are almost hidden, Abacus Bot happily pointing only at the big dial. Right table: the same scale, ruler and caliper all redrawn at the same size on one common board with a shared baseline; Intern Sia lines them up, Assistant Haru nods.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "robo",
+   "sia",
+   "asst"
+  ]
+ },
+ {
+  "id": "ill_12_2",
+  "kind": "ill",
+  "alt": "같은 물고기 떼를 크기 순 세 상자와 체형 별 세 상자로 나누는 두 방법",
+  "prompt": "A crowd of fish of many sizes and shapes in the middle. On the left, three crates sorted by size (small, medium, big) where different body shapes are mixed in each crate. On the right, three crates sorted by body shape (tall round, slim long, ordinary) where sizes are mixed. Fruit-fly researcher holds a caliper on the right; Abacus Bot holds a scale on the left; the Doctor stands between them like a referee.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "fly",
+   "robo",
+   "doc"
+  ]
+ },
+ {
+  "id": "ill_13_1",
+  "kind": "ill",
+  "alt": "늘 가던 매대만 고르는 주판봇과, 가끔 새 매대도 시험하는 초파리 연구원",
+  "prompt": "A market street with three stalls. Abacus Bot stands stubbornly in front of the first stall only, holding a single coin; behind him the third stall has a long happy queue that he never looked at. Fruit-fly researcher walks between stalls with a small notebook, trying each one now and then, and points at the busy third stall. Intern Moa holds a dice (randomness) in her hand.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "robo",
+   "fly",
+   "moa"
+  ]
+ },
+ {
+  "id": "ill_13_2",
+  "kind": "ill",
+  "alt": "4×4 바닥의 자리마다 화살표 표지판이 하나씩 생겨나며 창고까지 길이 이어지는 모습",
+  "prompt": "A 4x4 tiled floor seen from a slightly high angle. Small arrow-shaped floor stickers appear on tiles, more of them near the green crate corner, fading toward the start corner (learning spreading backward). One tile has a blue puddle. An orange-and-gray cargo cart robot follows the arrows. Intern Sia places a new arrow sticker; Assistant Haru counts steps on her fingers.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia",
+   "asst"
+  ]
+ },
+ {
+  "id": "ill_14_1",
+  "kind": "ill",
+  "alt": "경보가 울린 물고기 상자 중 진짜 상한 것은 일부뿐 — 1,000마리 격자 앞의 저울",
+  "prompt": "A large wall grid of many small fish tiles (about 100 tiles) where a few tiles glow red (really spoiled and alarmed) and twice as many glow orange (fine but falsely alarmed), the rest are gray. A sniffer device with a red light sits on a table. The Doctor points at the red tiles; Abacus Bot looks surprised at the many orange tiles; Fruit-fly researcher counts with a clicker.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "doc",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "ill_14_2",
+  "kind": "ill",
+  "alt": "영어 단어 블록을 저울에 올려 긍정·부정을 재고, 블록 사슬로 다음 단어를 잇는 모습",
+  "prompt": "Left: a balance scale with blank wooden word blocks on each pan; the right pan (positive, teal) is slightly heavier than the left pan (negative, orange) even though one dark heavy block sits on the left. Right: a chain of blank word blocks on a table where a new block is being attached at the end by Intern Sia. Assistant Haru looks puzzled at the scale; Intern Moa cheers at the chain.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia",
+   "asst",
+   "moa"
+  ]
+ },
+ {
+  "id": "scene_12_lv1",
+  "kind": "scene",
+  "alt": "정답 열을 가린 물고기 기록과 같은 잣대 맞추기",
+  "prompt": "Debate scene: the Doctor moderates; on a table a fish record sheet with one column covered by a paper strip; Abacus Bot proposes using only the scale, Fruit-fly researcher shows a ruler and caliper side by side.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "doc",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "scene_12_lv2",
+  "kind": "scene",
+  "alt": "깃발 세 개로 모이고, 깃발을 옮기고, 다시 모이기",
+  "prompt": "Intern Sia presents on a schoolyard-like floor: three flags on stands, fish tokens walking to the nearest flag, footprints showing a flag moved toward the middle of its group.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia"
+  ]
+ },
+ {
+  "id": "scene_12_lv3",
+  "kind": "scene",
+  "alt": "크기 상자와 체형 상자 — 무엇으로 묶을까",
+  "prompt": "Counseling scene: Intern Moa asks the Doctor at a desk with two crates of fish, one sorted by size and one by body shape.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "moa",
+   "doc"
+  ]
+ },
+ {
+  "id": "scene_12_lv4",
+  "kind": "scene",
+  "alt": "모둠을 몇 개로 나눌까 — 팔꿈치 모양 곡선",
+  "prompt": "Assistant Haru presents at a board with bars getting shorter and a bent-elbow curve; Abacus Bot wants the smallest bar, Fruit-fly researcher points at the bend.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "asst",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "scene_12_lv5",
+  "kind": "scene",
+  "alt": "입체 물체의 그림자 — 가장 잘 보이는 각도",
+  "prompt": "Intern Sia and Intern Moa shine a flashlight on a wire 3D model of dots; the shadow on the wall shows a long slanted bar.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia",
+   "moa"
+  ]
+ },
+ {
+  "id": "scene_13_lv1",
+  "kind": "scene",
+  "alt": "설명서 없이 게임을 배우듯 — 행동하고 점수 받기",
+  "prompt": "Intern Sia presents with a game controller in hand; a 4x4 floor grid with a little cart robot, a puddle tile and a crate tile; a small blank scoreboard lights up.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia"
+  ]
+ },
+ {
+  "id": "scene_13_lv2",
+  "kind": "scene",
+  "alt": "늘 가던 매대 vs 새 매대",
+  "prompt": "Debate: the Doctor moderates between Abacus Bot (at one stall) and Fruit-fly researcher (walking among three stalls); Intern Moa rolls a die.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "doc",
+   "robo",
+   "fly",
+   "moa"
+  ]
+ },
+ {
+  "id": "scene_13_lv3",
+  "kind": "scene",
+  "alt": "길 메모가 창고에서부터 쌓인다",
+  "prompt": "Assistant Haru presents a 4x4 floor where arrow stickers spread backward from the crate corner; Abacus Bot is amazed.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "asst",
+   "robo"
+  ]
+ },
+ {
+  "id": "scene_13_lv4",
+  "kind": "scene",
+  "alt": "용돈 규칙의 빈틈 — 점수표가 행동을 정한다",
+  "prompt": "Counseling: Intern Moa shows the Doctor a cart robot stuck at the start tile bumping into the wall; the Doctor holds a rule sheet with one line crossed out.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "moa",
+   "doc"
+  ]
+ },
+ {
+  "id": "scene_14_lv1",
+  "kind": "scene",
+  "alt": "화재 경보기와 요리 연기 — 울렸다고 다 불은 아니다",
+  "prompt": "Debate: a fish sniffer device beeps; the Doctor moderates; Abacus Bot raises his hand confidently while Fruit-fly researcher points at a big grid of mostly gray fish tiles.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "doc",
+   "robo",
+   "fly"
+  ]
+ },
+ {
+  "id": "scene_14_lv2",
+  "kind": "scene",
+  "alt": "시식 평가가 쌓일수록 마음이 굳어진다",
+  "prompt": "Intern Moa and Abacus Bot present: a queue of customers with burgers, a stack of thumbs-up and thumbs-down cards growing, and a bell curve on a board getting narrower.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "moa",
+   "robo"
+  ]
+ },
+ {
+  "id": "scene_14_lv3",
+  "kind": "scene",
+  "alt": "단어 증거 저울",
+  "prompt": "Intern Sia presents a balance with blank word blocks; one heavy dark block on the negative pan but three blocks on the positive pan tip it the other way; Assistant Haru is shocked.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "sia",
+   "asst"
+  ]
+ },
+ {
+  "id": "scene_14_lv4",
+  "kind": "scene",
+  "alt": "다음 말 잇기",
+  "prompt": "Assistant Haru presents a chain of blank word blocks; at the end two candidate blocks wait, one bigger (more likely) than the other; Fruit-fly researcher folds his arms, Abacus Bot cheers.\n3:2 landscape, high-resolution 16-bit RPG pixel art on a 600x400 native grid (2x2 per pixel), white or light background, no text, no letters, no numbers.",
+  "refs": [
+   "asst",
+   "fly",
+   "robo"
+  ]
+ }
+]

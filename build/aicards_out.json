@@ -110,6 +110,38 @@
    "imgs": [
     "w11_ai2_1.png"
    ]
+  },
+  "12_1": {
+   "out": "         count   mean\ncluster              \n0           62  775.0\n1           30   39.0\n2           66  213.0\ncluster     0   1   2\nSpecies              \nBream      28   0   7\nParkki      0   3   8\nPerch      19  10  27\nPike       12   0   5\nRoach       0   3  16\nSmelt       0  14   0\nWhitefish   3   0   3",
+   "imgs": []
+  },
+  "12_2": {
+   "out": "explained ratio: [0.878 0.085]  total: 0.963\nPC1 weights: [0.42 0.42 0.42 0.43 0.34 0.41]",
+   "imgs": [
+    "w12_ai2_1.png"
+   ]
+  },
+  "13_1": {
+   "out": "추정 확률: [0.31 0.41 0.7 ]\n고른 횟수: [ 42.  32. 926.]\n총 판매: 677.0",
+   "imgs": [
+    "w13_ai1_1.png"
+   ]
+  },
+  "13_2": {
+   "out": "[['>' '>' 'v' 'v']\n ['^' 'H' 'v' 'v']\n ['>' '>' '>' 'v']\n ['>' '>' '>' 'G']]\n처음 20판 평균 걸음: 10.95 / 마지막 20판: 6.7",
+   "imgs": [
+    "w13_ai2_1.png"
+   ]
+  },
+  "14_1": {
+   "out": "사전 평균: 0.5\n사후 평균: 0.708\n95% 구간: [0.516 0.868]",
+   "imgs": [
+    "w14_ai1_1.png"
+   ]
+  },
+  "14_2": {
+   "out": "                               negative  positive\nfresh fish and friendly staff      0.06      0.94\nexpensive and smelled bad          0.93      0.07\nsmall portions but tasty           0.33      0.67\nthe fish was not fresh             0.34      0.66\nnot bad, quite fresh               0.80      0.20",
+   "imgs": []
   }
  }
 }

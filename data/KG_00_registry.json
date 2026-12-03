@@ -11,7 +11,8 @@
    "pages": [
     "pyml_w01",
     "pyml_w02",
-    "pyml_w08"
+    "pyml_w08",
+    "pyml_w14"
    ]
   },
   "lab:topic/python-machine-learning": {
@@ -29,7 +30,10 @@
     "pyml_w08",
     "pyml_w09",
     "pyml_w10",
-    "pyml_w11"
+    "pyml_w11",
+    "pyml_w12",
+    "pyml_w13",
+    "pyml_w14"
    ]
   },
   "lab:concept/rule-vs-ml": {
@@ -93,7 +97,8 @@
    "en": "unsupervised learning",
    "type": "Term",
    "pages": [
-    "pyml_w01"
+    "pyml_w01",
+    "pyml_w12"
    ]
   },
   "lab:term/reinforcement-learning": {
@@ -101,7 +106,8 @@
    "en": "reinforcement learning",
    "type": "Term",
    "pages": [
-    "pyml_w01"
+    "pyml_w01",
+    "pyml_w13"
    ]
   },
   "lab:term/target": {
@@ -126,7 +132,10 @@
    "type": "Work",
    "pages": [
     "pyml_w01",
-    "pyml_w08"
+    "pyml_w08",
+    "pyml_w12",
+    "pyml_w13",
+    "pyml_w14"
    ]
   },
   "lab:work/otdeck": {
@@ -288,7 +297,9 @@
     "pyml_w02",
     "pyml_w05",
     "pyml_w07",
-    "pyml_w11"
+    "pyml_w11",
+    "pyml_w12",
+    "pyml_w14"
    ]
   },
   "lab:method/pyml_w02-fly": {
@@ -415,7 +426,8 @@
    "type": "Term",
    "pages": [
     "pyml_w03",
-    "pyml_w11"
+    "pyml_w11",
+    "pyml_w12"
    ]
   },
   "lab:work/w03deck": {
@@ -473,7 +485,8 @@
    "pages": [
     "pyml_w04",
     "pyml_w05",
-    "pyml_w08"
+    "pyml_w08",
+    "pyml_w12"
    ]
   },
   "lab:concept/list-scatter": {
@@ -1342,7 +1355,9 @@
    "en": "From one fish: decision trees, random forests, gradient descent, batches and epochs",
    "type": "Topic",
    "pages": [
-    "pyml_w11"
+    "pyml_w11",
+    "pyml_w12",
+    "pyml_w13"
    ]
   },
   "lab:concept/question-first": {
@@ -1486,7 +1501,8 @@
    "en": "Fish Catch 데이터 fishcatch (이 저장소 data/fishmarket_practice.csv, 159마리 · 7품종)",
    "type": "Work",
    "pages": [
-    "pyml_w11"
+    "pyml_w11",
+    "pyml_w12"
    ]
   },
   "lab:method/pyml_w11-fly": {
@@ -1503,6 +1519,514 @@
    "type": "Method",
    "pages": [
     "pyml_w11"
+   ]
+  },
+  "lab:topic/pyml-w12": {
+   "ko": "정답 없이 무리 찾기 — 비지도 학습",
+   "en": "Finding groups without answers: unsupervised learning, K-Means and PCA",
+   "type": "Topic",
+   "pages": [
+    "pyml_w12",
+    "pyml_w13"
+   ]
+  },
+  "lab:concept/unsupervised-learning": {
+   "ko": "비지도 학습과 표준화",
+   "en": "unsupervised learning and standardization",
+   "type": "Concept",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:concept/k-means": {
+   "ko": "K-Means 군집",
+   "en": "k-means clustering",
+   "type": "Concept",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:concept/cluster-interpretation": {
+   "ko": "특성 선택과 군집 해석",
+   "en": "feature choice and cluster interpretation",
+   "type": "Concept",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:concept/choosing-k": {
+   "ko": "군집 수 선택",
+   "en": "choosing the number of clusters",
+   "type": "Concept",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:concept/pca": {
+   "ko": "주성분 분석",
+   "en": "principal component analysis",
+   "type": "Concept",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/distance": {
+   "ko": "거리",
+   "en": "distance",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/k-means": {
+   "ko": "K-Means",
+   "en": "k means",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/centroid": {
+   "ko": "중심",
+   "en": "centroid",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/convergence": {
+   "ko": "수렴",
+   "en": "convergence",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/crosstab": {
+   "ko": "교차표",
+   "en": "crosstab",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/adjusted-rand-index": {
+   "ko": "ARI",
+   "en": "adjusted rand index",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/inertia": {
+   "ko": "inertia",
+   "en": "inertia",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/elbow-method": {
+   "ko": "엘보",
+   "en": "elbow method",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/silhouette-score": {
+   "ko": "실루엣 점수",
+   "en": "silhouette score",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/pca": {
+   "ko": "PCA",
+   "en": "pca",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/principal-component": {
+   "ko": "주성분",
+   "en": "principal component",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:term/explained-variance-ratio": {
+   "ko": "설명된 분산 비율",
+   "en": "explained variance ratio",
+   "type": "Term",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:work/deck1214": {
+   "ko": "12~14층 통합 실습 — 비지도 학습 · 강화학습 · 베이지안과 언어 모델 (강의 슬라이드, 한국어 · 中文)",
+   "en": "12~14층 통합 실습 — 비지도 학습 · 강화학습 · 베이지안과 언어 모델 (강의 슬라이드, 한국어 · 中文)",
+   "type": "Work",
+   "pages": [
+    "pyml_w12",
+    "pyml_w13",
+    "pyml_w14"
+   ]
+  },
+  "lab:method/pyml_w12-fly": {
+   "ko": "모양 비율 두 개 (높이 ÷ 몸길이, 두께 ÷ 몸길이)",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:method/pyml_w12-robo": {
+   "ko": "크기 숫자 여섯 개 전부",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "pyml_w12"
+   ]
+  },
+  "lab:topic/pyml-w13": {
+   "ko": "해 보고 받은 점수로 배우기 — 강화학습",
+   "en": "Learning from rewards: reinforcement learning, exploration and Q-learning",
+   "type": "Topic",
+   "pages": [
+    "pyml_w13",
+    "pyml_w14"
+   ]
+  },
+  "lab:concept/reinforcement-learning": {
+   "ko": "강화학습의 구성 요소",
+   "en": "agent environment state action reward",
+   "type": "Concept",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:concept/exploration-exploitation": {
+   "ko": "탐험과 활용 (ε-greedy)",
+   "en": "exploration and exploitation with epsilon greedy",
+   "type": "Concept",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:concept/q-learning": {
+   "ko": "Q러닝",
+   "en": "q-learning",
+   "type": "Concept",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:concept/reward-design": {
+   "ko": "보상 설계와 응용",
+   "en": "reward design and applications",
+   "type": "Concept",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/agent": {
+   "ko": "에이전트",
+   "en": "agent",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/environment": {
+   "ko": "환경",
+   "en": "environment",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/state": {
+   "ko": "상태",
+   "en": "state",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/action": {
+   "ko": "행동",
+   "en": "action",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/reward": {
+   "ko": "보상",
+   "en": "reward",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/exploration": {
+   "ko": "탐험",
+   "en": "exploration",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/exploitation": {
+   "ko": "활용",
+   "en": "exploitation",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/epsilon-greedy": {
+   "ko": "ε-greedy",
+   "en": "epsilon greedy",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/multi-armed-bandit": {
+   "ko": "멀티암드 밴딧",
+   "en": "multi armed bandit",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/q-learning": {
+   "ko": "Q러닝",
+   "en": "q learning",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/q-table": {
+   "ko": "Q표",
+   "en": "q table",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/discount-factor": {
+   "ko": "할인율",
+   "en": "discount factor",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/reward-hacking": {
+   "ko": "보상 해킹",
+   "en": "reward hacking",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:term/rlhf": {
+   "ko": "RLHF",
+   "en": "rlhf",
+   "type": "Term",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:work/sutton": {
+   "ko": "Reinforcement Learning: An Introduction (2nd ed.)",
+   "en": "Reinforcement Learning: An Introduction (2nd ed.)",
+   "type": "Work",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:method/pyml_w13-fly": {
+   "ko": "ε = 0.1 — 열 번에 한 번은 아무 매대나",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:method/pyml_w13-robo": {
+   "ko": "ε = 0 — 지금까지 최고인 매대만",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "pyml_w13"
+   ]
+  },
+  "lab:topic/pyml-w14": {
+   "ko": "증거로 믿음을 고친다 — 베이지안과 언어 모델",
+   "en": "Updating beliefs with evidence: Bayes, naive Bayes on English reviews, and next-word probability",
+   "type": "Topic",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:concept/bayes-theorem": {
+   "ko": "베이즈 정리",
+   "en": "bayes theorem",
+   "type": "Concept",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:concept/bayesian-update": {
+   "ko": "베타 분포 베이즈 갱신",
+   "en": "beta binomial bayesian update",
+   "type": "Concept",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:concept/naive-bayes": {
+   "ko": "단어 세기와 나이브 베이즈",
+   "en": "bag of words and naive bayes",
+   "type": "Concept",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:concept/language-model": {
+   "ko": "다음 단어 확률 (바이그램 언어 모델)",
+   "en": "bigram next word probability",
+   "type": "Concept",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/bayes-theorem": {
+   "ko": "베이즈 정리",
+   "en": "bayes theorem",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/prior": {
+   "ko": "사전 확률",
+   "en": "prior",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/posterior": {
+   "ko": "사후 확률",
+   "en": "posterior",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/false-positive-rate": {
+   "ko": "오경보율",
+   "en": "false positive rate",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/conditional-probability": {
+   "ko": "조건부 확률",
+   "en": "conditional probability",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/beta-distribution": {
+   "ko": "베타 분포",
+   "en": "beta distribution",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/credible-interval": {
+   "ko": "95% 구간",
+   "en": "credible interval",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/bag-of-words": {
+   "ko": "단어 주머니",
+   "en": "bag of words",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/naive-bayes": {
+   "ko": "나이브 베이즈",
+   "en": "naive bayes",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/countvectorizer": {
+   "ko": "CountVectorizer",
+   "en": "countvectorizer",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/bigram": {
+   "ko": "바이그램",
+   "en": "bigram",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:term/language-model": {
+   "ko": "언어 모델",
+   "en": "language model",
+   "type": "Term",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:work/jm": {
+   "ko": "Speech and Language Processing (3rd ed. draft) — N-gram Language Models · Naive Bayes",
+   "en": "Speech and Language Processing (3rd ed. draft) — N-gram Language Models · Naive Bayes",
+   "type": "Work",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:method/pyml_w14-fly": {
+   "ko": "33% — 1,000마리로 세어 보기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "pyml_w14"
+   ]
+  },
+  "lab:method/pyml_w14-robo": {
+   "ko": "90% — 검사기 정확도 그대로",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "pyml_w14"
    ]
   }
  }

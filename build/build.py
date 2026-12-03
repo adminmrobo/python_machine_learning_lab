@@ -340,7 +340,6 @@ def page_html(P, prev, nxt, fname):
     last = len(P['steps']) - 1
     for i, s in enumerate(P['steps']):
         B.append(step_html(P, i, s))
-        if P['num'] in ('12', '13', '14', '15'): continue
         if i == 0: B.append(ill_html(P, 1))
         if i == 1: B.append(aicard_html(P, 1))
         if i == 2: B.append(ill_html(P, 2))
@@ -405,7 +404,7 @@ def check(name, doc):
 def main():
     pages = []
     for f in sorted(glob.glob(os.path.join(HERE, 'pages', 'w*.py'))):
-        g = {'say': say, 'face': face, 'E': E, 'json': json}
+        g = {'say': say, 'face': face, 'E': E, 'json': json, '__file__': f}
         exec(open(f, encoding='utf-8').read(), g); P = g['PAGE']; P.setdefault('id', 'pyml_w' + P['num'])
         P.setdefault('chip', '%dF · %d주차' % (int(P['num']), int(P['num'])))
         pages.append((P, 'w%s_%s.html' % (P['num'], P['slug'])))
