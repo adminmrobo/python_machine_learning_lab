@@ -99,3 +99,5 @@ pre.prm{margin:0;padding:12px 14px;white-space:pre-wrap;word-break:break-word;fo
 .kfig{margin:12px 0;text-align:center}.kfig img{max-width:100%;height:auto;border:1px solid #d9e2ea;border-radius:12px}.kfig figcaption{font-size:13px;color:#5b6874}
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 14px}
 .kcheck{list-style:none;padding:0}.kcheck li{margin:6px 0}
+.kmore{margin:6px 0 10px;padding-left:22px}.kmore li{margin:5px 0}.cp.sm{font-size:12px;padding:1px 8px;margin-left:4px}
+.kml{margin:12px 0 0;font-size:14.5px;color:#5b6874}.kml b{color:#1e55c8}

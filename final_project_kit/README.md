@@ -8,8 +8,9 @@ Fish Market CSV를 **Colab 파일 올리기 모듈**(`files.upload()`)로 읽어
 | 파일 · 文件 | 내용 · 内容 |
 |---|---|
 | `fish_market.csv` | Fish Market 159줄 (무게 0g 1줄 포함) · 159 行（含重量 0g 的 1 行） |
-| `w15_final_kit_ko.ipynb` · `w15_final_kit_zh.ipynb` | 실습 노트북, 실행 결과 포함 · 实践笔记本，含运行结果 — [Colab 한국어](https://colab.research.google.com/github/adminmrobo/python_machine_learning_lab/blob/main/final_project_kit/w15_final_kit_ko.ipynb) · [Colab 中文](https://colab.research.google.com/github/adminmrobo/python_machine_learning_lab/blob/main/final_project_kit/w15_final_kit_zh.ipynb) |
-| `w15_prompt_book_ko.md` · `w15_prompt_book_zh.md` | 프롬프트 풀 버전 (한 번에 전체 · 단계별 · 앱 · 보고서 · 점검표) · 提示词完整版 |
+| `w15_final_kit_ko.ipynb` · `w15_final_kit_zh.ipynb` | 정답 노트북, 실행 결과(기준값) 포함 · 答案笔记本，含运行结果（标准值） — [Colab 한국어](https://colab.research.google.com/github/adminmrobo/python_machine_learning_lab/blob/main/final_project_kit/w15_final_kit_ko.ipynb) · [Colab 中文](https://colab.research.google.com/github/adminmrobo/python_machine_learning_lab/blob/main/final_project_kit/w15_final_kit_zh.ipynb) |
+| `w15_prompt_book_ko.md` · `w15_prompt_book_zh.md` | 학생용 프롬프트 — 첫 메시지 · 여섯 단계(짧은 질문 + 이어서 묻기) · 앱 · 점검표 · 学生用提示词 |
+| `w15_prompt_book_detail_ko.md` · `_zh.md` | 교수자용 상세판 — 정답 노트북과 같은 결과가 나오도록 설정을 모두 적은 긴 프롬프트 · 教师用详细版 |
 | `w15_app_example_ko.html` · `w15_app_example_zh.html` | 앱 프롬프트대로 만든 독립 HTML 앱 예시 (맨 위 `MAKER`에 만든 사람) · 应用示例（最上面的 `MAKER` 填制作者） |
 | `app_data.json` | 노트북 12번 셀이 만드는 앱 재료 · 笔记本第 12 个单元格生成的应用材料 |
 | `kit_numbers.json` | 노트북을 실제로 실행한 기준값 · 实际运行笔记本得到的标准值 |
