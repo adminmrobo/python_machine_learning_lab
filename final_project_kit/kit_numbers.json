@@ -1,0 +1,42 @@
+{
+ "rows": 158,
+ "species": 7,
+ "train": 118,
+ "test": 40,
+ "acc5": 0.775,
+ "acc8": 1.0,
+ "cv5": [
+  0.81,
+  0.72,
+  0.72,
+  0.81,
+  0.77
+ ],
+ "cv5_mean": 0.766,
+ "cv8": [
+  1.0,
+  1.0,
+  1.0,
+  0.94,
+  0.94
+ ],
+ "cv8_mean": 0.974,
+ "r2_lin": 0.896,
+ "mae_lin": 92.0,
+ "r2_rf": 0.953,
+ "mae_rf": 50.2,
+ "neg_lin": 5,
+ "k": 0.2519,
+ "b": 13.5,
+ "r2_vol": 0.937,
+ "mae_vol": 63.9,
+ "rule_acc": 0.925,
+ "new_species": "Bream",
+ "new_rf": 290,
+ "new_vol": 344,
+ "top_feat": [
+  "HeightRatio",
+  "TailRatio",
+  "Height"
+ ]
+}

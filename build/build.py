@@ -376,6 +376,19 @@ def slot_html(P, prev, nxt, fname):
     sp, exmap = collect_sprites(body)
     return head('%s · %s' % (P['title'], SERIES), P['desc'], P['title'], url, og='cover_%s' % P['num']) + '<body><div id="prog"></div><div id="tip"></div>%s<script>var SPRITE=%s;var EXMAP=%s;</script><script>%s</script></body></html>' % (body, esc_json(sp), esc_json(exmap), JS)
 
+def kit_html(P, prev, nxt, fname):
+    url = SITE + 'weeks/' + fname
+    navs = [('top', '처음')] + P['nav']
+    kp = ''.join('<div><b>%s</b><span>%s</span></div>' % kv for kv in P['stats'])
+    body = ('<nav class="top" aria-label="이 페이지 차례"><a class="brand" href="../index.html"><span class="hex">%d</span>%s</a><div class="links">%s</div></nav>%s'
+            '<main id="top"><header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s</h1><p class="question">%s</p>'
+            '<section class="kpis" aria-label="이 층의 숫자 요약">%s</section><div class="talk">%s%s</div></div></header>%s</main>') % (
+        int(P['num']), SERIES, ''.join('<a href="#%s">%s</a>' % a for a in navs), cover(P), P['kicker'], P['title'], P['lead'], kp,
+        say('robo', 'smile', P['robo']), say('doc', 'front', P['doc']), P['body'])
+    body += footer(P, prev, nxt)
+    sp, exmap = collect_sprites(body)
+    return head('%s · %s' % (P['title'], SERIES), P['desc'], P['title'], url, og='cover_%s' % P['num']) + '<body><div id="prog"></div><div id="tip"></div>%s<script>var SPRITE=%s;var EXMAP=%s;</script><script>%s</script></body></html>' % (body, esc_json(sp), esc_json(exmap), JS)
+
 def index_html(pages, IDX):
     rows = []
     for P, fn in reversed(pages):
@@ -415,6 +428,8 @@ def main():
         nxt = (pages[i + 1][1], pages[i + 1][0]['chip'] + ' ' + pages[i + 1][0]['title']) if i + 1 < len(pages) else None
         if P['kind'] == 'slot':
             doc = slot_html(P, prev, nxt, fn); kg = None
+        elif P['kind'] == 'kit':
+            doc = kit_html(P, prev, nxt, fn); kg = None
         else:
             doc, kg = page_html(P, prev, nxt, fn)
             for n in kg['nodes']:

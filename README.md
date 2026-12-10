@@ -52,7 +52,7 @@
 | 12F | 12 | [정답 없이 무리 찾기 — 비지도 학습](weeks/w12_unsupervised_kmeans_pca.html) | 초파리팀 승 |
 | 13F | 13 | [해 보고 받은 점수로 배우기 — 강화학습](weeks/w13_reinforcement_learning.html) | 초파리팀 승 |
 | 14F | 14 | [증거로 믿음을 고친다 — 베이지안과 언어 모델](weeks/w14_bayesian_and_language_models.html) | 초파리팀 승 |
-| 15F | 15 | 공사 중 (강의 자료를 받으면 엽니다) | — |
+| 15F | 15 | [기말 점검실 — 최종 프로젝트 실습 키트](weeks/w15_final_showcase.html) · [키트 폴더](final_project_kit/) | — |
 | B1 | — | [**지하 실전 연습장**](practice/index.html) — 생선가게 · 택시회사 · 배터리 공장 · 보험사 | 미션 판정 |
 
 ## 구성
@@ -62,6 +62,7 @@ index.html                 건물 안내도 (강좌 안내 · 15층 · 두 팀 �
 weeks/wNN_*.html           층 페이지 (단일 파일)
 practice/index.html        지하 실전 연습장 (네 장면, 미션 자동 판정)
 slides/                    통합 실습 슬라이드 · 정답 노트북 (10~11층 · 12~14층, 한국어 · 中文)
+final_project_kit/         15층 기말 프로젝트 실습 키트 — 노트북 · 프롬프트북 · 앱 예시 (한국어 · 中文)
 data/rides.csv             택시 1,200건 (수업용 합성 데이터)
 data/payments.csv          결제 800건 (수업용 합성 데이터)
 data/fishmarket_practice.csv  물고기 159마리 (JSE fishcatch — 1917년 핀란드 랭겔매베시 호수 어획 기록, 11층)
@@ -136,7 +137,7 @@ docs/                      검토 보고서 · 그림 지시문
 | 12F | 12 | [没有答案也能找群组 —— 无监督学习](weeks/w12_unsupervised_kmeans_pca.zh.html) | 果蝇队胜 |
 | 13F | 13 | [靠尝试后得到的分数学习 —— 强化学习](weeks/w13_reinforcement_learning.zh.html) | 果蝇队胜 |
 | 14F | 14 | [用证据修正信念 —— 贝叶斯与语言模型](weeks/w14_bayesian_and_language_models.zh.html) | 果蝇队胜 |
-| 15F | 15 | 施工中（收到讲义后开放） | — |
+| 15F | 15 | [期末检查室 —— 期末项目实践工具包](weeks/w15_final_showcase.zh.html) · [工具包文件夹](final_project_kit/) | — |
 | B1 | — | [**地下实战练习场**](practice/index.zh.html) —— 鱼店 · 出租车公司 · 电池工厂 · 保险公司 | 任务判定 |
 
 ## 构成
